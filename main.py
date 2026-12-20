@@ -9,8 +9,7 @@ from src.predict import (
     get_locations,
     predict_house_price,
 )
-
-
+#Yasir Afridi
 # =========================================================
 # FASTAPI APP
 # =========================================================

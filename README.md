@@ -1,4 +1,3 @@
-
 # 🏡 Lahore House Price Prediction System
 
 A Machine Learning-based web application that predicts house prices in Lahore, Pakistan, using property details such as location, covered area, number of bedrooms, and bathrooms.
